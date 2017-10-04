@@ -1,1 +1,10 @@
-Welcome to the RxJava2Guide wiki!
+# Glossary
+| Terms | Description |
+| - | - |
+| Observable | An object to be observed by Observer |
+| Observer | An object to observe Observable like "Listener" |
+| Backpressure | A mechanism to control the data emission frequency from Observable to Observer |
+
+# RxJava 2 Observables
+* Observable
+* Flowable
