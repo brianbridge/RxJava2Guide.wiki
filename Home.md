@@ -7,4 +7,11 @@
 
 # RxJava 2 Observables
 * Observable
+  * 
 * Flowable
+* Single
+  * SingleObserver<T>
+* Completable
+  * CompletableObserver<T>
+* Maybe
+  * MaybeObserver<T>
